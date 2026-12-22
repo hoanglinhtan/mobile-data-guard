@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mobile Data Guard</string>
+    <string name="channel_warning_name">Cảnh báo dung lượng</string>
+    <string name="channel_warning_desc">Thông báo khi dung lượng di động đạt ngưỡng cảnh báo trong ngày</string>
+    <string name="channel_critical_name">Vượt giới hạn dung lượng</string>
+    <string name="channel_critical_desc">Thông báo khẩn khi dung lượng di động vượt giới hạn hàng ngày</string>
+</resources>
